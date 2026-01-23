@@ -3,6 +3,8 @@ $\color{blue}{Context}$
 Soil DNA was extracted using the Norgen’s Soil DNA Isolation (Magnetic Bead System) kit (Norgen Biotek Corp., Ontario, Canada). Section 2 (2.3 DNA isolation using Manual Method) of the protocol (DNA isolation from the prepared soil lysate) was performed in Opentrons OT-2 (Opentrons Labworks, Inc., UK).
 The protocol was designed using Opentrons Protocol Designer Version 8.4.4 and divided into three sub-protocols to prevent errors. In the effort to save time and enhance precision, mixing steps were done manually. The OT-2 made scripts can be found at this repository.
 
+**Protocol for only one plate well column filled (8 wells) available in standard-protocol branch**
+
 $\color{blue}{Deck-Preparation-details}$
 
 The protocol was divided into three to minimize errors with the tip racks counted in the script. Every labware used was DNA-free. Every mixture of buffers and its addition to reservoirs was freshly made.
