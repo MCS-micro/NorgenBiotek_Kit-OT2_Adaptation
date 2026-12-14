@@ -45,7 +45,9 @@ Per column of a 15mL NEST 12 well reservoir. To the amount set by the kit manufa
 - One well is filled with 5520 μL in a single reservoir.
 
 
-
+## License & Usage
+© 2026 Carolina Santos. All Rights Reserved.
+This repository is shared for viewing purposes only. No part of this code or analysis may be copied, modified, distributed, or used without explicit written permission from the author.
 
 
 
